@@ -1,0 +1,107 @@
+subject	run	center_prefix	sfreq_json	onset_s	offset_s	first_change_s	clinical_onset_s	sz_event_s	onset_label	offset_label	onset_candidates	offset_candidates	notes	status	baseline_ok
+sub-jh101	sub-jh101_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					58.95				79.875:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh101	sub-jh101_ses-presurgery_task-ictal_acq-ecog_run-02	jh	1000.0					66.825				275.850:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh101	sub-jh101_ses-presurgery_task-ictal_acq-ecog_run-03	jh	1000.0					58.95				79.875:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh101	sub-jh101_ses-presurgery_task-ictal_acq-ecog_run-04	jh	1000.0					58.95				84.825:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh102	sub-jh102_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					59.774			54.834:* poss r onset; 115.000:Z CLINICAL ONSET	333.944:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh102	sub-jh102_ses-presurgery_task-ictal_acq-ecog_run-02	jh	1000.0					59.774			60.762:Z ELECTROGRAPHIC ONS	226.993:Z CLINICAL END; 227.000:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh102	sub-jh102_ses-presurgery_task-ictal_acq-ecog_run-03	jh	1000.0					59.774			65.949:Z ELECTROGRAPHIC ONS; 84.968:z clinical onset	179.816:Z SEIZURE OVER	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh102	sub-jh102_ses-presurgery_task-ictal_acq-ecog_run-04	jh	1000.0					59.774			61.997:Z ELECTROGRAPHIC ONS; 118.000:z clinical onset		free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh102	sub-jh102_ses-presurgery_task-ictal_acq-ecog_run-05	jh	1000.0					59.774			167.960:z clinical onset	249.964:OVER	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh102	sub-jh102_ses-presurgery_task-ictal_acq-ecog_run-06	jh	1000.0					59.774			61.997:Z ELECTROGRAPHIC ONS; 82.992:z clinical onset		free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh103	sub-jh103_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					59.89200000000001					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh103	sub-jh103_ses-presurgery_task-ictal_acq-ecog_run-02	jh	1000.0					59.89200000000001				192.924:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh103	sub-jh103_ses-presurgery_task-ictal_acq-ecog_run-03	jh	1000.0					59.89200000000001				180.780:Z ELECTROGRAPHIC END	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh104	sub-jh104_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					58.99499999999999					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh104	sub-jh104_ses-presurgery_task-ictal_acq-ecog_run-02	jh	1000.0					58.99499999999999					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh104	sub-jh104_ses-presurgery_task-ictal_acq-ecog_run-03	jh	1000.0					58.99499999999999					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh104	sub-jh104_ses-presurgery_task-ictal_acq-ecog_run-04	jh	1000.0					58.99499999999999					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh104	sub-jh104_ses-presurgery_task-ictal_acq-ecog_run-05	jh	1000.0					58.99499999999999					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh104	sub-jh104_ses-presurgery_task-ictal_acq-ecog_run-06	jh	1000.0					58.99499999999999					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh105	sub-jh105_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					62.909					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh105	sub-jh105_ses-presurgery_task-ictal_acq-ecog_run-02	jh	1000.0					58.996					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh105	sub-jh105_ses-presurgery_task-ictal_acq-ecog_run-03	jh	1000.0					58.996					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh105	sub-jh105_ses-presurgery_task-ictal_acq-ecog_run-04	jh	1000.0					58.996				108.962:Z OVER	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh105	sub-jh105_ses-presurgery_task-ictal_acq-ecog_run-05	jh	1000.0					58.996					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh106	sub-jh106_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					61.899					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh108	sub-jh108_ses-presurgery_task-ictal_acq-ecog_run-01	jh	1000.0					59.823			67.896:clinical onset	78.867:END FAST	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh108	sub-jh108_ses-presurgery_task-ictal_acq-ecog_run-02	jh	1000.0					59.823					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh108	sub-jh108_ses-presurgery_task-ictal_acq-ecog_run-03	jh	1000.0					59.823					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh108	sub-jh108_ses-presurgery_task-ictal_acq-ecog_run-04	jh	1000.0					58.995				108.882:OVER	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh108	sub-jh108_ses-presurgery_task-ictal_acq-ecog_run-05	jh	1000.0					64.998				109.917:OVER	free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-jh108	sub-jh108_ses-presurgery_task-ictal_acq-ecog_run-06	jh	1000.0					58.995					free text: curate onset/offset by hand; SZ EVENT meaning not assumed	review	
+sub-pt01	sub-pt01_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	75.95	161.82	74.71			onset	offset	75.950:onset	161.820:offset		auto_single	True
+sub-pt01	sub-pt01_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	93.0	180.73	89.9			AD1-3 onset	offset	93.000:AD1-3 onset	180.730:offset		auto_single	True
+sub-pt01	sub-pt01_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	108.81	272.8	104.78			onset	offset	108.810:onset	272.800:offset		auto_single	True
+sub-pt01	sub-pt01_ses-presurgery_task-ictal_acq-ecog_run-04	pt	1000.0	127.72	219.79	119.97			definite onset	offset	127.720:definite onset	219.790:offset		auto_single	True
+sub-pt10	sub-pt10_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	44.330000000000005	193.00600000000003				onset	offset	44.330:onset	193.006:offset		auto_single	True
+sub-pt10	sub-pt10_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	56.26500000000001	207.32800000000003				onset	offset	56.265:onset	207.328:offset		auto_single	True
+sub-pt10	sub-pt10_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	96.503	200.16700000000003				onset	offset	96.503:onset	200.167:offset		auto_single	True
+sub-pt11	sub-pt11_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	60.26	116.38				onset	offset	60.260:onset	116.380:offset		auto_single	True
+sub-pt11	sub-pt11_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	75.67	183.54				onset	offset	75.670:onset	183.540:offset		auto_single	True
+sub-pt11	sub-pt11_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0									167.670:end		review	
+sub-pt11	sub-pt11_ses-presurgery_task-ictal_acq-ecog_run-04	pt	1000.0	67.62	166.52				onset	offset	67.620:onset	166.520:offset		auto_single	True
+sub-pt12	sub-pt12_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	73.005	313.41				onset TT3	offset	73.005:onset TT3	313.410:offset		auto_single	True
+sub-pt12	sub-pt12_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	76.725	580.32				onset	offset	76.725:onset	580.320:offset		auto_single	True
+sub-pt13	sub-pt13_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	68.08	77.28				sz onset #18	offset	68.080:sz onset #18	77.280:offset		auto_single	True
+sub-pt13	sub-pt13_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	71.07	80.5				sz onset #19	Offset	71.070:sz onset #19	80.500:Offset		auto_single	True
+sub-pt13	sub-pt13_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	77.74	86.25				SEIZURE #17 ONSET	offset	77.740:SEIZURE #17 ONSET	86.250:offset		auto_single	True
+sub-pt13	sub-pt13_ses-presurgery_task-ictal_acq-ecog_run-04	pt	1000.0	67.39	77.05				sz #12 onset	offset	67.390:sz #12 onset	77.050:offset		auto_single	True
+sub-pt14	sub-pt14_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	80.784	195.602				EEG onset	offset	80.784:EEG onset	195.602:offset		auto_single	True
+sub-pt14	sub-pt14_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0								90.508:eeg onset; 112.574:eeg onset	206.074:offset		review	
+sub-pt14	sub-pt14_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	86.02	169.796	75.174			DEFINITE ONSET	offset	86.020:DEFINITE ONSET	169.796:offset		auto_single	True
+sub-pt15	sub-pt15_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0								150.849:Onset	269.064:OFFSET; 638.694:Offset		review	
+sub-pt15	sub-pt15_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	135.198	992.34		168.831		Onset	offset	135.198:Onset	992.340:offset		auto_single	True
+sub-pt15	sub-pt15_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0			104.895					115.218:Onset; 115.551:sz onset #3	383.283:definite off		review	
+sub-pt15	sub-pt15_ses-presurgery_task-ictal_acq-ecog_run-04	pt	1000.0	135.864	362.304				Onset	Offset	135.864:Onset	362.304:Offset		auto_single	True
+sub-pt16	sub-pt16_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	82.995	329.968				Onset	Offset	82.995:Onset	329.968:Offset		auto_single	True
+sub-pt16	sub-pt16_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	92.049	205.727				onset	Offset	92.049:onset	205.727:Offset		auto_single	True
+sub-pt16	sub-pt16_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	140.84	234.901				onset	offset	140.840:onset	234.901:offset		auto_single	True
+sub-pt17	sub-pt17_ses-presurgery_task-ictal_acq-ecog_run-01	pt	2000.0											no_marker	
+sub-pt17	sub-pt17_ses-presurgery_task-ictal_acq-ecog_run-02	pt	2000.0	67.592	199.652				onset	offset	67.592:onset	199.652:offset		auto_single	True
+sub-pt17	sub-pt17_ses-presurgery_task-ictal_acq-ecog_run-03	pt	2000.0											no_marker	
+sub-pt2	sub-pt2_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0									204.740:offset		review	
+sub-pt2	sub-pt2_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	89.662	233.686		97.781		onset TT1, PST1, MST	offset with attenuta	89.662:onset TT1, PST1, MST	233.686:offset with attenuta		auto_single	True
+sub-pt2	sub-pt2_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	139.788	736.711	134.846			definite onset	offset with attenuat	139.788:definite onset	736.711:offset with attenuat		auto_single	True
+sub-pt3	sub-pt3_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0			90.9					107.775:onset	194.625:sz end; 208.800:seizure off		review	
+sub-pt3	sub-pt3_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0			91.125	109.575					226.800:offset		review	
+sub-pt6	sub-pt6_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	120.958	228.715	118.502			ictal onset	offset	120.958:ictal onset	228.715:offset		auto_single	True
+sub-pt6	sub-pt6_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0				169.464					275.379:offset		review	
+sub-pt6	sub-pt6_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	122.186	285.817	120.651	158.105		sz onset	offset	122.186:sz onset	285.817:offset		auto_single	True
+sub-pt7	sub-pt7_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	88.77600000000001	119.738				onset	offset	88.776:onset	119.738:offset		auto_single	True
+sub-pt7	sub-pt7_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	80.83000000000001	144.39800000000002		89.05000000000001		onset	offset	80.830:onset	144.398:offset		auto_single	True
+sub-pt7	sub-pt7_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	150.42600000000002	212.35		159.46800000000002		onset	offset	150.426:onset	212.350:offset		auto_single	True
+sub-pt8	sub-pt8_ses-presurgery_task-ictal_acq-ecog_run-01	pt	1000.0	44.722	138.335				onset	offset	44.722:onset	138.335:offset		auto_single	True
+sub-pt8	sub-pt8_ses-presurgery_task-ictal_acq-ecog_run-02	pt	1000.0	44.722	129.997				onset	offset	44.722:onset	129.997:offset		auto_single	True
+sub-pt8	sub-pt8_ses-presurgery_task-ictal_acq-ecog_run-03	pt	1000.0	44.722	133.787				onset	offset	44.722:onset	133.787:offset		auto_single	True
+sub-umf001	sub-umf001_ses-presurgery_task-ictal_acq-ecog_run-01	umf	999.4121	60.00027352941176	91.00049823529412				eeg sz start	eeg sz end	60.000:eeg sz start	91.000:eeg sz end		auto_clean	True
+sub-umf002	sub-umf002_ses-presurgery_task-ictal_acq-ecog_run-01	umf	999.4121	87.00014647058823	138.0001288235294				eeg sz start	eeg sz end	87.000:eeg sz start	138.000:eeg sz end		auto_clean	True
+sub-umf003	sub-umf003_ses-presurgery_task-ictal_acq-ecog_run-01	umf	499.7071	59.99914696638656	131.99932402941175				eeg sz start	eeg sz end	59.999:eeg sz start	131.999:eeg sz end		auto_clean	True
+sub-umf004	sub-umf004_ses-presurgery_task-ictal_acq-seeg_run-01	umf	999.4121	135.00036529411764	186.0003476470588				eeg sz start	eeg sz end	135.000:eeg sz start	186.000:eeg sz end		auto_clean	True
+sub-umf005	sub-umf005_ses-presurgery_task-ictal_acq-ecog_run-01	umf	1024.5998	116.00041359633028	188.0002327981652				eeg sz start	eeg sz end	116.000:eeg sz start	188.000:eeg sz end		auto_clean	True
+sub-ummc001	sub-ummc001_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	499.7071	31.000159617647057	132.99991016386554				sz onset	sz offset	31.000:sz onset	133.000:sz offset		auto_clean	True
+sub-ummc001	sub-ummc001_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	499.7071	31.000159617647057	141.00059689495797				sz onset	sz offset	31.000:sz onset	141.001:sz offset		auto_clean	True
+sub-ummc001	sub-ummc001_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	499.7071	63.0009053697479	155.00079808823529				sz onset	sz offset	63.001:sz onset	155.001:sz offset		auto_clean	True
+sub-ummc002	sub-ummc002_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	499.7071	59.99914696638656	110.9990222394958				sz onset	sz offset	59.999:sz onset	110.999:sz offset		auto_clean	True
+sub-ummc002	sub-ummc002_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	499.7071	49.000704176470585	233.00048961344535				sz onset	sz offset	49.001:sz onset	233.000:sz offset		auto_clean	True
+sub-ummc002	sub-ummc002_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	499.7071	8.000686731092436	213.0007739579832				sz onset	sz offset	8.001:sz onset	213.001:sz offset		auto_clean	False
+sub-ummc003	sub-ummc003_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	249.8536	59.99914696638656	159.0011414537815				sz onset	sz offset	59.999:sz onset	159.001:sz offset		auto_clean	True
+sub-ummc003	sub-ummc003_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	249.8536	45.99894577310924	138.00083966386555				sz onset	sz offset	45.999:sz onset	138.001:sz offset		auto_clean	True
+sub-ummc003	sub-ummc003_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	249.8536	56.000804773109245	200.0011588991597				sz onset	sz offset	56.001:sz onset	200.001:sz offset		auto_clean	True
+sub-ummc004	sub-ummc004_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	249.8536	66.99924756302521	167.99841197478992				sz onset	sz offset	66.999:sz onset	167.998:sz offset		auto_clean	True
+sub-ummc004	sub-ummc004_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	249.8536	30.99815844537815	188.99871376470588				sz onset	sz offset	30.998:sz onset	188.999:sz offset		auto_clean	True
+sub-ummc004	sub-ummc004_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	249.8536	37.998259042016805	149.9998685882353				sz onset	sz offset	37.998:sz onset	150.000:sz offset		auto_clean	True
+sub-ummc005	sub-ummc005_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	999.4121	46.00004294117647	167.00017764705882				sz onset	sz offset	46.000:sz onset	167.000:sz offset		auto_clean	True
+sub-ummc005	sub-ummc005_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	999.4121	60.00027352941176	213.0002205882353				sz onset	sz offset	60.000:sz onset	213.000:sz offset		auto_clean	True
+sub-ummc006	sub-ummc006_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	249.8536	48.00011804201681	80.99944875630251				sz onset	sz offset	48.000:sz onset	80.999:sz offset		auto_clean	True
+sub-ummc006	sub-ummc006_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	249.8536	26.99981625210084	59.99914696638656				sz onset	sz offset	27.000:sz onset	59.999:sz offset		auto_clean	False
+sub-ummc006	sub-ummc006_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	249.8536	22.000887924369746	44.99835963865546				sz onset	sz offset	22.001:sz onset	44.998:sz offset		auto_clean	False
+sub-ummc007	sub-ummc007_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	999.4121	60.00027352941176	273.00049411764707				sz onset	sz offset	60.000:sz onset	273.000:sz offset		auto_clean	True
+sub-ummc007	sub-ummc007_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	999.4121	60.99986117647058	165.9995894117647				sz onset	sz offset	61.000:sz onset	166.000:sz offset		auto_clean	True
+sub-ummc007	sub-ummc007_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	999.4121	60.00027352941176	288.00031235294114				sz onset	sz offset	60.000:sz onset	288.000:sz offset		auto_clean	True
+sub-ummc008	sub-ummc008_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	249.8536	64.99807529411764	142.99976799159663				sz onset	sz offset	64.998:sz onset	143.000:sz offset		auto_clean	True
+sub-ummc008	sub-ummc008_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	999.4121	51.99957	237.9999176470588				sz onset	sz offset	52.000:sz onset	238.000:sz offset		auto_clean	True
+sub-ummc008	sub-ummc008_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	999.4121	60.00027352941176	189.9996988235294				sz onset	sz offset	60.000:sz onset	190.000:sz offset		auto_clean	True
+sub-ummc009	sub-ummc009_ses-presurgery_task-ictal_acq-ecog_run-01	ummc	999.4121	60.99986117647058	148.00000764705882				sz onset	sz offset	61.000:sz onset	148.000:sz offset		auto_clean	True
+sub-ummc009	sub-ummc009_ses-presurgery_task-ictal_acq-ecog_run-02	ummc	999.4121	60.99986117647058	84.99997058823529				sz onset	sz offset	61.000:sz onset	85.000:sz offset		auto_clean	True
+sub-ummc009	sub-ummc009_ses-presurgery_task-ictal_acq-ecog_run-03	ummc	999.4121	60.00027352941176	160.00006235294117				sz onset	sz offset	60.000:sz onset	160.000:sz offset		auto_clean	True

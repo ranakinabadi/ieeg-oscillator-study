@@ -1,0 +1,13 @@
+run_key	onset_s	offset_s	include_primary	basis
+sub-pt11_run-03	67.6	167.7	1	labels 'start'/'end' (no 'sz'/'onset' wording): medium confidence
+sub-pt14_run-02	90.5	206.1	1	two 'eeg onset' markers (90.5, 112.6): earliest taken; sensitivity: 112.6
+sub-pt15_run-01	150.8	269.1	1	two offsets (269.1, 638.7): earliest after onset taken; later one kept as sensitivity
+sub-pt15_run-03	115.2	383.3	1	onset 115.2 / 'sz onset #3' 115.6: earliest; 'possible off' 356.6 excluded, 'definite off' 383.3 used
+sub-pt17_run-01			0	no seizure-like marker
+sub-pt17_run-03			0	no seizure-like marker
+sub-pt2_run-01			0	only an uncertain '?onset ?TT1 then PST' at 105.9; no clean EEG onset
+sub-pt3_run-01	107.8	194.6	1	offsets 'sz end' 194.6 / 'off on left' 203.4 / 'seizure off' 208.8: earliest taken; '1st change?' 90.9 kept separate
+sub-pt3_run-02			0	only 'clinical onset' (109.6) and '1st change?'; no EEG onset marker
+sub-pt6_run-02			0	only 'clinical onset' (169.5); no EEG onset marker
+sub-jh102_run-02	60.762	227.0	1	explicit 'Z ELECTROGRAPHIC ONS' and 'Z ELECTROGRAPHIC END'; LOW confidence: JHH marker times repeat across runs
+sub-jh102_run-03	65.949	179.816	1	explicit electrographic onset; 'Z SEIZURE OVER' used as offset; LOW confidence

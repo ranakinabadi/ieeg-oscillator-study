@@ -1,0 +1,363 @@
+{
+  "xlsx_md5": "7a10f68269e40d5cbde6bfeb0add603e",
+  "xlsx_md5_matches_v1.0.7": true,
+  "n_public_patients": 35,
+  "n_patients_with_labels": 34,
+  "n_channel_rows_labelled": 3577,
+  "n_soz_channels": 409,
+  "n_soz_bad_in_every_run": 14,
+  "per_patient": {
+    "sub-pt01": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 4,
+      "n_channels_excluded_named_NA": 4,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 10,
+      "soz_matched": 10,
+      "soz_unmatched": []
+    },
+    "sub-pt2": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 8,
+      "soz_matched": 8,
+      "soz_unmatched": []
+    },
+    "sub-pt3": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 2,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 37,
+      "soz_matched": 37,
+      "soz_unmatched": []
+    },
+    "sub-pt6": {
+      "outcome": "F",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 12,
+      "soz_matched": 12,
+      "soz_unmatched": []
+    },
+    "sub-pt7": {
+      "outcome": "F",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 16,
+      "soz_matched": 16,
+      "soz_unmatched": []
+    },
+    "sub-pt8": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 16,
+      "soz_matched": 16,
+      "soz_unmatched": []
+    },
+    "sub-pt10": {
+      "outcome": "F",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 10,
+      "soz_matched": 10,
+      "soz_unmatched": []
+    },
+    "sub-pt11": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 4,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 20,
+      "soz_matched": 20,
+      "soz_unmatched": []
+    },
+    "sub-pt12": {
+      "outcome": "F",
+      "center": "nih",
+      "n_runs": 2,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 9,
+      "soz_matched": 9,
+      "soz_unmatched": []
+    },
+    "sub-pt13": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 4,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 6,
+      "soz_matched": 6,
+      "soz_unmatched": []
+    },
+    "sub-pt14": {
+      "outcome": "F",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 7,
+      "soz_matched": 7,
+      "soz_unmatched": []
+    },
+    "sub-pt15": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 4,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 18,
+      "soz_matched": 18,
+      "soz_unmatched": []
+    },
+    "sub-pt16": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 6,
+      "soz_matched": 6,
+      "soz_unmatched": []
+    },
+    "sub-pt17": {
+      "outcome": "S",
+      "center": "nih",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 2,
+      "soz_matched": 2,
+      "soz_unmatched": []
+    },
+    "sub-ummc001": {
+      "outcome": "NR",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 3,
+      "soz_matched": 3,
+      "soz_unmatched": []
+    },
+    "sub-ummc002": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 10,
+      "soz_matched": 7,
+      "soz_unmatched": [
+        "ATT1",
+        "ATT2",
+        "ATT3"
+      ]
+    },
+    "sub-ummc003": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 12,
+      "soz_matched": 12,
+      "soz_unmatched": []
+    },
+    "sub-ummc004": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 2,
+      "soz_matched": 2,
+      "soz_unmatched": []
+    },
+    "sub-ummc005": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 2,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 6,
+      "soz_matched": 6,
+      "soz_unmatched": []
+    },
+    "sub-ummc006": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 9,
+      "soz_matched": 9,
+      "soz_unmatched": []
+    },
+    "sub-ummc007": {
+      "outcome": "NR",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 4,
+      "soz_matched": 4,
+      "soz_unmatched": []
+    },
+    "sub-ummc008": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 23,
+      "soz_matched": 23,
+      "soz_unmatched": []
+    },
+    "sub-ummc009": {
+      "outcome": "S",
+      "center": "ummc",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 14,
+      "soz_matched": 14,
+      "soz_unmatched": []
+    },
+    "sub-jh101": {
+      "outcome": "F",
+      "center": "jhh",
+      "n_runs": 4,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 5,
+      "soz_matched": 5,
+      "soz_unmatched": []
+    },
+    "sub-jh102": {
+      "outcome": "NR",
+      "center": "jhh",
+      "n_runs": 6,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 2,
+      "soz_matched": 2,
+      "soz_unmatched": []
+    },
+    "sub-jh103": {
+      "outcome": "F",
+      "center": "jhh",
+      "n_runs": 3,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 19,
+      "soz_matched": 19,
+      "soz_unmatched": []
+    },
+    "sub-jh104": {
+      "outcome": "NR",
+      "center": "jhh",
+      "n_runs": 6,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 6,
+      "soz_matched": 6,
+      "soz_unmatched": []
+    },
+    "sub-jh105": {
+      "outcome": "S",
+      "center": "jhh",
+      "n_runs": 5,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 26,
+      "soz_matched": 26,
+      "soz_unmatched": []
+    },
+    "sub-jh106": {
+      "outcome": "NR",
+      "center": "jhh",
+      "n_runs": 1,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_status": "UNKNOWN (empty cell): no labels written"
+    },
+    "sub-jh108": {
+      "outcome": "F",
+      "center": "jhh",
+      "n_runs": 6,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 8,
+      "soz_matched": 8,
+      "soz_unmatched": []
+    },
+    "sub-umf001": {
+      "outcome": "S",
+      "center": "umf",
+      "n_runs": 1,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 33,
+      "soz_matched": 33,
+      "soz_unmatched": []
+    },
+    "sub-umf002": {
+      "outcome": "F",
+      "center": "umf",
+      "n_runs": 1,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 4,
+      "soz_matched": 4,
+      "soz_unmatched": []
+    },
+    "sub-umf003": {
+      "outcome": "F",
+      "center": "umf",
+      "n_runs": 1,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 4,
+      "soz_matched": 4,
+      "soz_unmatched": []
+    },
+    "sub-umf004": {
+      "outcome": "S",
+      "center": "umf",
+      "n_runs": 1,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 31,
+      "soz_matched": 31,
+      "soz_unmatched": []
+    },
+    "sub-umf005": {
+      "outcome": "S",
+      "center": "umf",
+      "n_runs": 1,
+      "n_channels_excluded_named_NA": 0,
+      "soz_tokens_unparsed": [],
+      "soz_listed": 14,
+      "soz_matched": 14,
+      "soz_unmatched": []
+    }
+  }
+}
