@@ -1,0 +1,9 @@
+# Libraries the code imports. Pin exact versions before release: run `pip freeze | grep -iE "^(numpy|scipy|pandas|matplotlib|openpyxl|pytest)=="`
+# in the environment that produced the results (the features runs also record them in params.json).
+# The unit tests were run with Python 3.12, numpy 2.5.4, scipy 1.18.1, pandas 3.0.6.
+numpy
+scipy
+pandas
+matplotlib
+openpyxl
+pytest

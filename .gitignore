@@ -1,0 +1,15 @@
+# data and large intermediates (regenerable; see README)
+ds003029*/
+*.eeg
+*.vhdr
+*.vmrk
+features/
+eval_logs/
+*.log
+*.zip
+labels_out/
+audit_out/
+# python
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/

@@ -1,0 +1,39 @@
+# Documentation of the settings behind the reported results. The scripts take these as command-line arguments
+# (their defaults match); this file is NOT read by the code.
+dataset:
+  name: Epilepsy-iEEG-Multicenter-Dataset
+  openneuro_id: ds003029
+  version: "1.0.7"
+  doi: "doi:10.18112/openneuro.ds003029.v1.0.7"
+  license: CC0
+  exceptions:
+    - "sub-umf002 .. sub-umf005 *_ieeg.eeg come from snapshot 1.0.0 (truncated in 1.0.1-1.0.7); see configs/umf_v1.0.0_replacements.tsv"
+  integrity: configs/manifest_ds003029_v1.0.7.tsv   # size + MD5 of every annexed file, from the dataset's git-annex keys
+labels:
+  source: sourcedata/clinical_data_summary.xlsx
+  expected_md5: 7a10f68269e40d5cbde6bfeb0add603e
+  rules: see the docstring of scripts/build_soz_labels.py
+seizure_times:
+  decisions: configs/seizure_overrides.tsv
+windows: {guard_s: 10, baseline_start_s: 2, min_len_s: 20, max_len_s: 60}
+preprocessing:
+  fs_hz: 250
+  notch_hz: 60
+  reference_primary: raw                 # sensitivity: car_group, car_global
+  channel_filter_primary: signal_qc      # sensitivity: status_good (the dataset's own bad flags)
+  qc_z: 3.5
+  qc_min_dev_log10_var: 0.5
+  min_car_group: 4
+features:
+  bands_hz: {theta: [4, 8], alpha: [8, 13], beta: [13, 30], gamma: [30, 80]}
+  max_group_coupling: 20
+  coupling_ridge: 0.01
+evaluation:
+  population_primary: S
+  min_per_class: 2
+  min_patients: 5
+  n_perm: 2000
+  n_boot: 5000
+  seed: 0
+  null: contiguity-preserving circular shift of SOZ labels within group
+  plan: docs/analysis_plan.md
