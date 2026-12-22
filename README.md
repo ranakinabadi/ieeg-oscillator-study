@@ -56,7 +56,7 @@ python scripts/make_figures.py        --eval eval --out figures
 `scripts/kuramoto_validation.py` runs the simulation study (all data simulated and labelled as such). `python -m pytest -q tests` runs the
 24 unit tests (fixtures are simulated test files, not data).
 
-## Analysis in brief (full plan: `docs/analysis_plan.md`, fixed before any feature-versus-SOZ contrast; written 14 Dec 2026 before any feature-versus-SOZ contrast was computed; committed on `[fill in date]`, hash `[fill in]`; this is a self-reported timeline, not a registry pre-registration)
+## Analysis in brief (full plan: `docs/analysis_plan.md`, fixed before any feature-versus-SOZ contrast; written 14 Dec 2026 before any feature-versus-SOZ contrast was computed)
 
 Baseline window = [2 s, reference time - 10 s], at most 60 s and at least 20 s. Features per channel: log band power and relative power
 (theta, alpha, beta, gamma), line length, and within-group node strength of PLV, wPLI and Kuramoto-regression coupling (groups of at most
